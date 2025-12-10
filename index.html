@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Calculator</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="calculator">
+  <div class="display-box">
+    <input type="text" id="input" readonly>
+  </div>
+
+  <div class="keys">
+    <button onclick="Cube()">x³</button>
+    <button onclick="Square()">x²</button>
+    <button onclick="clearAllData()" class="op">C</button>
+    <button onclick="backSpace()" class="op">⌫</button>
+
+    <button onclick="setNum(Math.PI)">π</button>
+    <button onclick="Sqrt()">√</button>
+    <button onclick="CubeRoot()">∛</button>
+    <button onclick="setNum('/')" class="op">/</button>
+
+    <button onclick="setNum('7')">7</button>
+    <button onclick="setNum('8')">8</button>
+    <button onclick="setNum('9')">9</button>
+    <button onclick="setNum('*')" class="op">*</button>
+
+    <button onclick="setNum('4')">4</button>
+    <button onclick="setNum('5')">5</button>
+    <button onclick="setNum('6')">6</button>
+    <button onclick="setNum('-')" class="op">-</button>
+
+    <button onclick="setNum('1')">1</button>
+    <button onclick="setNum('2')">2</button>
+    <button onclick="setNum('3')">3</button>
+    <button onclick="setNum('+')" class="op">+</button>
+
+    <button onclick="Percent()">%</button>
+    <button onclick="setNum('0')">0</button>
+    <button onclick="setNum('.')">.</button>
+    <button onclick="Equal()" class="eq">=</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
